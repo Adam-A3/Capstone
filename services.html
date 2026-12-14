@@ -3,8 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="css/style.css">
+    <title>Adam's Robots | Services</title>
+<script src="https://cdn.tailwindcss.com"></script> <!--Link to tailwind-->
+<link rel="stylesheet" href="css/style.css">
+
 </head>
 <body>
     <header>
@@ -13,7 +15,7 @@
             <polygon points="50,2 60.78,35.17 95.65,35.17 67.44,55.67 78.21,88.83 50,68.33 21.79,88.83 32.56,55.67 4.35,35.17 39.22,35.17" fill="blue"/> <!--A blue star-->
             <text x="50" y="57" text-anchor="middle" font-family="Black Ops One" fill="white" font-size="20">A.R</text> <!--White text-->
         </svg>
-        <h1>Adam's Robots</h1>
+        <h2>Adam's Robots</h2>
 
         <button class="hamburger" id="hamburger" aria-label="Open navigation menu"> <!--Creates the hamburger on smaller screens-->
                 <span></span>
@@ -28,5 +30,104 @@
             <a class="navlink" href="contact.html">Contact</a>
         </nav>
     </header>
+
+    <main>
+        <div class="hero"> <!--The hero section-->
+            <img class="hero-img" src="img/hero3.png" alt="A black and purple background"> <!--Hero image-->
+            <div class="hero-content"> <!--Contains hero text-->
+                <h1>Services</h1>
+                <p>Our robots</p>
+            </div>
+        </div>
+
+        <div class="services-grid">
+            <div class="cards-grid"> <!--Sets layout of the cards-->
+                <div class="card-with-svg"> <!--Customizes the cards themselves-->
+                    <img src="img/star.svg" alt="blue star"> <!--Links to a star svg-->
+                    <h3>Construction Bot</h3>
+                    <p>The Construction Bot is created to build and asseamble things, with built-in tools to help with any job.</p>
+                    <p>$45,000</p>
+                </div>
+                <div class="card-with-svg">
+                    <img src="img/star.svg" alt="blue star">
+                    <h3>Security Bot</h3>
+                    <p>The Security bot is perfect for security for your building or protecting your valueables. It can defend against theives and intruders, as well as scout out potential vulnerabilities.</p>
+                    <p>$55,000</p>
+                </div>
+                <div class="card-with-svg">
+                    <img src="img/star.svg" alt="blue star">
+                    <h3>Janitor Bot</h3>
+                    <p>The Janitor Bot can clean up any mess, big or small. Equip with a wide variety of cleaning tools. Can make any room spotless.</p>
+                    <p>$25,000</p>
+                </div>
+                <div class="card-with-svg">
+                    <img src="img/star.svg" alt="blue star">
+                    <h3>Chef Bot</h3>
+                    <p>The Chef Bot can perfectly cook up any receipe it is given. With built-in knowledge from the worlds greatest chefs, it can craft the highest quality meals. </p>
+                    <p>$40,000</p>
+                </div>
+                <div class="card-with-svg">
+                    <img src="img/star.svg" alt="blue star">
+                    <h3>Assistant Bot</h3>
+                    <p>The "default" robot. This robot can perform a variety of simple tasks, and includes some basic features from other specialized robots.</p>
+                    <p>$20,000</p>
+                </div>
+                <div class="card-with-svg">
+                    <img src="img/star.svg" alt="blue star">
+                    <h3>Transport Bot</h3>
+                    <p>The Transport Bot specializes in operating a variety of vehicles, from busses to airplanes. It's advanced AI allows it to take the fastest route while also keeping safety a priority.</p>
+                    <p>$85,000</p>
+                </div>
+            </div>    
+        </div>
+
+        <!-- Tailwind section -->
+    <div class="FAQ">
+        <div class="bg-slate-100 p-8"> <!--Slate background, padding-->
+
+            <h2 class="text-center text-4xl mb-8 sm:text-4.5xl md:text-5xl lg:text-6xl"> <!--Centers text and changes text size with screen size-->
+                FAQ
+            </h2>
+
+            <div class="max-w-3xl mx-auto space-y-4"> <!--Sets max width, centers items, adds space between items-->
+
+                <details class="bg-white p-5 rounded-lg shadow border-2 border-blue-800 hover:scale-105 hover:shadow-lg"><!--White background, padding, rounded corners, shadow, enlarges and gains bigger shadow when hovered-->
+                    <summary class="font-bold cursor-pointer"><!--Adds bold font and changes cursor to pointer--> 
+                        Is there a warranty?
+                    </summary>
+                    <p class="mt-3"> <!--Adds a top margin-->
+                        Yes, we offer a two year warranty for all of our robots.
+                    </p>
+                </details>
+
+                <details class="bg-white p-5 rounded-lg shadow border-2 border-blue-800 hover:scale-105 hover:shadow-lg">
+                    <summary class="font-bold cursor-pointer">
+                        Do the robots have safety features?
+                    </summary>
+                    <p class="mt-3">
+                        Yes, each robot has safety features related to the tasks it performs.
+                    </p>
+                </details>
+
+                <details class="bg-white p-5 rounded-lg shadow border-2 border-blue-800 hover:scale-105 hover:shadow-lg">
+                    <summary class="font-bold cursor-pointer">
+                        How long do the robots take to ship?
+                    </summary>
+                    <p class="mt-3">
+                        The standard shipping time is one week.
+                    </p>
+                </details>
+
+            </div>
+        </div>
+    </div>
+    <div class="services-cta-container">
+        <a href="contact.html" class="repeat-CTA">Contact us!</a> <!--Repeat CTA-->
+    </div>
+    </main>
+    <footer> <!--Site footer-->
+        <p>&copy;2026 Adam's Robots. Email us at <a href="mailto:adams.robots@gmail.com">adams.robots@gmail.com</a></p>
+    </footer>
 </body>
+<script src="js/script.js"></script> <!--Links javascript file that contains hamburger nav script-->
 </html>

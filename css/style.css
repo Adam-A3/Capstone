@@ -39,10 +39,17 @@ header{ /*Aligns items in the header and sets text and BG color*/
     top: 0;
     z-index: 10;
 }
-
+header h2{ /*Font for header h2*/
+     font-family: 'Black Ops One';
+    font-weight: 400;
+    font-style: normal;
+    font-size: clamp(1.5rem,3vw,3rem);
+}
 .navlink{ /*Sets style for links in navigation*/
     color: #FFF838;
     font-size: clamp(1rem,1.5vw,1.8rem);
+    text-decoration: underline;
+    text-underline-offset: 4px;
 }
 
 .navlink:hover{ /*Changes color when hovered over*/
@@ -122,6 +129,11 @@ header{ /*Aligns items in the header and sets text and BG color*/
 
 .hero-content h1{
     font-size: clamp(2.5rem,5vw,4rem);
+    /*Ensures same hero margin on all pages*/
+    margin-top: 0.67em;
+    margin-bottom: 0.67em;
+    margin-left: 0;
+    margin-right: 0;
 }
 
 .hero-content p{
@@ -157,7 +169,7 @@ header{ /*Aligns items in the header and sets text and BG color*/
     text-align: center;
 }
 
-.features-grid{ /*Sets the layout of the cards*/
+.cards-grid{ /*Sets the layout of the cards*/
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
     gap: 16px;
@@ -171,6 +183,7 @@ header{ /*Aligns items in the header and sets text and BG color*/
 
 .repeat-CTA{ /*Same as first CTA but with a differnt border color*/
     border-style: solid;
+    border-width: 2px;
     border-radius: 14px;
     background-color: blue;
     padding: 8px;
@@ -211,25 +224,26 @@ header{ /*Aligns items in the header and sets text and BG color*/
     text-align: center;
 }
 
-.wwb-grid{ /*Creates the layout for what we believe  cards*/
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 16px;
-    padding: 24px;
-}
-
-.wwb-card{ /*Adds a blue border to each card*/
+.card-with-svg{ /*Adds a blue border to each card and a small shadow*/
     border-style: solid;
     border-color: blue;
+    border-width: 2px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+    transition: box-shadow 0.3s ease-in-out; /*Transitions to larger shadow when hovered*/
 }
 
-.wwb-card img{ /*SVG star*/
+.card-with-svg:hover{
+    transform: translateY(-2px); /*slighly enlarges card when hovered*/
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25); /*Larger shadow ehn hovered*/
+}
+
+.card-with-svg img{ /*SVG star*/
     width: clamp(1.2rem,2.4vw,2.5rem); /*Resposnive size*/
     height: auto;
     vertical-align: middle; /*Sets star in correct location*/
 }
 
-.wwb-card h3{ /*Sets the card heading in right spot*/
+.card-with-svg h3{ /*Sets the card heading in right spot*/
     display: inline-block;
     vertical-align: middle;
 }
@@ -245,4 +259,111 @@ aside h2{ /*Aside heading*/
 
 aside p{ /*aside paragraph text*/
     font-size: clamp(0.8rem,1vw, 1.4rem) /*Resposive font size*/
+}
+
+.services-grid{
+    text-align: center;
+}
+
+.card-with-svg:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+/*Note: I was having issues with tailwind affecting my headings and my mailto link, so I ran my code through AI and asked how to fix it, and it gave me the three classes below to protect my headings and mailto link*/ 
+
+/* Protect robot card heading sizes */
+.card-with-svg h3 {
+    font-family: 'Black Ops One';
+    font-size: clamp(1.2rem, 2.4vw, 2.5rem);
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* Protect website h1 headings */
+header h1{
+    font-family: 'Black Ops One';
+    font-weight: 400;
+    font-style: normal;
+    font-size: clamp(1.5rem, 3vw, 3rem);
+}
+
+/*Protects mailto link by setting it to browser default*/
+footer a:-webkit-any-link {
+  color: -webkit-link; /* Renders as rgb(0, 0, 238) or #0000EE */
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/*Contains are aligns the CTA button on the services page*/
+.services-cta-container{
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.gallery-grid{ /*Creates a responive grid for the image gallery*/
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 6px;
+    background-color: whitesmoke;
+}
+
+.gallery-image{ /*Keeps images from overflowing*/
+    object-fit: cover;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.gallery-grid figure:nth-last-child(-n+2){ /*Makes last two images takeup two columns*/
+    grid-column: span 2;
+}
+
+@media (max-width: 767px){ /*Last two images only take one column on smaller screens*/
+.gallery-grid figure:nth-last-child(-n+2){
+    grid-column: span 1;
+}
+}
+
+.gallery-grid figure{ /*Needed to perserve image formating while contained within a figure*/
+    margin: 0;
+    width: 100%;
+}
+
+.video-section{ /*Moves text and objects to center*/
+   text-align: center;
+   margin-top: 50px;
+   margin-bottom: 50px;
+}
+
+video{ /*Stops video from getting to large*/
+    width: 100%;
+    max-width: 700px;
+}
+
+@media (min-width: 1024px){ /*Allows video to get larger on bigger screens*/
+    video{
+        max-width: 850px;
+    }
+}
+
+.audio-section{ /*Moves text and items to center*/
+    text-align: center;
+    background-color: whitesmoke;
+}
+
+audio{/*Stops overflow*/
+    max-width: 100%;
+}
+
+form{ /*Styles form elemetns*/
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 600px;
+    font-size: clamp(1.5rem,2.2vw,3rem);
+}
+
+form input {
+    max-width: 350px;
 }

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Adam's Robots | Contact</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -13,7 +13,7 @@
             <polygon points="50,2 60.78,35.17 95.65,35.17 67.44,55.67 78.21,88.83 50,68.33 21.79,88.83 32.56,55.67 4.35,35.17 39.22,35.17" fill="blue"/> <!--A blue star-->
             <text x="50" y="57" text-anchor="middle" font-family="Black Ops One" fill="white" font-size="20">A.R</text> <!--White text-->
         </svg>
-        <h1>Adam's Robots</h1>
+        <h2>Adam's Robots</h2>
 
         <button class="hamburger" id="hamburger" aria-label="Open navigation menu"> <!--Creates the hamburger on smaller screens-->
                 <span></span>
@@ -28,5 +28,47 @@
             <a class="navlink" href="contact.html">Contact</a>
         </nav>
     </header>
+
+    <main>
+        <div class="hero"> <!--The hero section-->
+            <img class="hero-img" src="img/hero5.jpg" alt="A sphere with red and purple lights with a dark background"> <!--Hero image-->
+            <div class="hero-content"> <!--Contains hero text-->
+                <h1>Contact</h1>
+                <p>Sent us a message</p>
+            </div>
+        </div>
+        <h2>Contact form</h2>
+        <form action="https://formspree.io/f/https://formspree.io/f/xkjbjpzn" method="POST"> <!--Creates a form the links to formspree-->
+            <label for="name">Your name</label> <!--Name-->
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Your email</label><!--Email-->
+            <input type="email" id="email" name="email" required>
+
+            <label for="subject">Subject</label><!--Subject-->
+            <input type="text" id="subject" name="subject">
+
+            <label for="message">Message</label><!--Message-->
+            <textarea id="message" name="message" rows="5" minlength="10" required></textarea>
+            <button type="submit">Send message</button>
+        </form>
+        <h2>Contact info</h2>
+        <p>Email: <a href="mailto:adams.robots@gmail.com">adams.robots@gmail.com</a></p>
+        <p>Phone: <a href="tel:1234567890">123-456-7890</a></p>
+        <address><!--Address-->
+            Vist us in person at:
+            <br>
+            Adams's Robots
+            <br>
+            123 Red Street
+            <br>
+            Dumfries, VA 22025
+        </address>
+    </main>
+    <br>
+    <footer> <!--Site footer-->
+        <p>&copy;2026 Adam's Robots. Email us at <a href="mailto:adams.robots@gmail.com">adams.robots@gmail.com</a></p>
+    </footer>
 </body>
+<script src="js/script.js"></script> <!--Links javascript file that contains hamburger nav script-->
 </html>
