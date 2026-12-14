@@ -364,6 +364,6 @@ form{ /*Styles form elemetns*/
     font-size: clamp(1.5rem,2.2vw,3rem);
 }
 
-form input {
+form input { /*Sets max length of form inputs*/
     max-width: 350px;
 }
